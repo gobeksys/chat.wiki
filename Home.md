@@ -1,1 +1,1 @@
-Welcome to the chat wiki!
+[Requisitos Funcionais](https://github.com/gobeksys/chat/wiki/Requisitos-Funcionais)
