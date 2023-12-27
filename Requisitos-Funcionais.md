@@ -18,3 +18,19 @@ O usuário deve poder criar salas para conversar com outros usuários.
 O usuário deve ser notificado quando receber novas mensagens.
 ## Armazenanamento de mensagens
 As mensagens devem ser armazenadas no banco de dados para que possam ser acessadas posteriormente.
+
+Exemplos de como esses requisitos serão implementados:
+
+## Cadastro de usuários
+O backend pode usar o modelo User para armazenar os dados dos usuários.
+O frontend pode fornecer um formulário para o usuário preencher seus dados de cadastro.
+## Login de usuários
+O backend pode usar o modelo User para verificar as credenciais do usuário.
+O frontend pode exibir uma mensagem de erro se as credenciais estiverem incorretas.
+## Envio de mensagens
+O backend pode usar o Socket.io para enviar a mensagem para todos os usuários conectados na mesma sala.
+O frontend pode exibir uma mensagem de confirmação se a mensagem foi enviada com sucesso.
+## Recebimento de mensagens
+O backend pode usar o Socket.io para receber as mensagens enviadas por outros usuários.
+O frontend pode exibir as mensagens recebidas na interface do usuário.
+
