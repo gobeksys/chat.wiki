@@ -16,7 +16,7 @@ As mensagens recebidas devem ser exibidas na interface do usuário.
 O usuário deve poder criar salas para conversar com outros usuários.
 ### Notificação de novas mensagens
 O usuário deve ser notificado quando receber novas mensagens.
-### Armazenanamento de mensagens
+### Armazenamento de mensagens
 As mensagens devem ser armazenadas no banco de dados para que possam ser acessadas posteriormente.
 
 Exemplos de como esses requisitos serão implementados:
